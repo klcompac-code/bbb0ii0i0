@@ -1,0 +1,7 @@
+packages:
+  - "api-server"
+  - "lib/*"
+
+catalog:
+  drizzle-orm: "^0.43.1"
+  "@types/node": "^22.15.3"

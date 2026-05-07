@@ -13,6 +13,7 @@
     "@workspace/api-zod": "workspace:*",
     "@workspace/db": "workspace:*",
     "cookie-parser": "^1.4.7",
+    "dotenv": "^16",
     "cors": "^2",
     "discord.js": "^14.26.4",
     "drizzle-orm": "catalog:",

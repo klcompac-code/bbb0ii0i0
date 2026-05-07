@@ -57,8 +57,8 @@ const RATE_LIMIT_SECONDS = 5;
 const DISCORD_RETRY_ATTEMPTS = 3;
 const DISCORD_RETRY_DELAY_MS = 2_000;
 
-// Path to the Lua dumper script (sennv.lua must live next to this file at runtime)
-const DUMPER_PATH = path.join(__dirname, "..", "sennv.lua");
+// Path to the Lua dumper script — resolved to dist/ at runtime
+const DUMPER_PATH = path.join(__dirname, "sennv.lua");
 
 // Lua interpreters to try, in order (same list as senvielle.py)
 const LUA_INTERPRETERS = ["lua5.3", "lua5.1", "lua5.4", "luajit", "lua"];

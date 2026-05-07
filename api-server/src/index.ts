@@ -1,3 +1,10 @@
+import { config as loadEnv } from "dotenv";
+import { resolve, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+loadEnv({ path: resolve(__dirname, "../../.env") });
+
 import app from "./app";
 import { logger } from "./lib/logger";
 import { startBot } from "./bot";
