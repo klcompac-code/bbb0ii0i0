@@ -19,17 +19,9 @@ function setupGitRemote(): boolean {
       stdio: "pipe",
     });
     return true;
-  } catch {
-    try {
-      execSync(`git remote add origin https://${pat}@github.com/${repo}.git`, {
-        cwd: process.cwd(),
-        stdio: "pipe",
-      });
-      return true;
-    } catch (err) {
-      logger.error({ err }, "Failed to set git remote URL");
-      return false;
-    }
+  } catch (err) {
+    logger.error({ err }, "Failed to set git remote URL");
+    return false;
   }
 }
 
